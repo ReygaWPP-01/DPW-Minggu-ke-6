@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Struktur Tombol Aksi</title>
+    <script src="https://tailwindcss.com"></script>
+  </head>
+  <body>
+    <td class="p-3">
+      <div class="flex gap-2">
+        <a
+          href="edit-produk.html"
+          class="text-blue-400 hover: underline text-sm font-medium"
+          >Edit</a
+        >
+        <span class="text-gray-300 dark:text-gray-600">|</span>
+        <a
+          href="#"
+          class="text-red-600 dark: text-red-400 hover: underline text-sm font-medium"
+          >Hapus</a
+        >
+      </div>
+    </td>
+  </body>
+</html>

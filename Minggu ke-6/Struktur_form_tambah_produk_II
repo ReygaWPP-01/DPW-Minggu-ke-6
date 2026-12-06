@@ -1,0 +1,92 @@
+<div
+  style="
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    background: #f8fafc;
+  "
+>
+  <div
+    style="
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      max-width: 320px;
+    "
+  >
+    <label
+      style="
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+        font-size: 0.9rem;
+      "
+      >Nama Produk</label
+    >
+    <input
+      type="text"
+      style="
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 6px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+      "
+    />
+    <label
+      style="
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+        font-size: 0.9rem;
+      "
+      >Kategori</label
+    >
+    <select
+      style="
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 6px;
+        margin-bottom: 10px;
+      "
+    >
+      <option>-- Pilih Kategori --</option>
+    </select>
+    <label
+      style="
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+        font-size: 0.9rem;
+      "
+      >Harga (Rp)</label
+    >
+    <input
+      type="number"
+      style="
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 6px;
+        margin-bottom: 12px;
+        box-sizing: border-box;
+      "
+    />
+    <button
+      type="button"
+      style="
+        background: #6f4e37;
+        color: white;
+        padding: 8px 16px;
+        border: none;
+        border-radius: 8px;
+      "
+    >
+      Simpan Produk
+    </button>
+  </div>
+</div>

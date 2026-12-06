@@ -1,0 +1,48 @@
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <script src="htps://cdn.tailwindcss.com"></script>
+    </head>
+    <body>
+      <div
+        class="bg-white- dark:bg-gray-800 rounded-lg shadow-md overflow-x-auto"
+      >
+        <table class="w-full border-collapse">
+          <caption class="sr-only">
+            Daftar Produk Kedai Kopi Reyga
+          </caption>
+          <thead>
+            <tr class="bg-gray-100 dark:bg-gray-700">
+              <th scope="col" class="text-left p-3 font-semibold">Gambar</th>
+              <th scope="col" class="text-left p-3 font-semibold">Nama Produk</th>
+              <th scope="col" class="text-left p-3 font-semibold">Kategori</th>
+              <th scope="col" class="text-left p-3 font-semibold">Harga</th>
+              <th scope="col" class="text-left p-3 font-semibold">Status</th>
+              <th scope="col" class="text-left p-3 font-semibold">Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr
+              class="border-b border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700/50"
+            >
+              <td class="p-3">
+                <img
+                  src="https://gendhiscoffee.id/wp-content/uploads/2025/01/es-kopi-susu-gula-aren.jpeg"
+                  alt="gambar kopi susu gula aren"
+                  class="w-12 h-12 object-cover rounded"
+                />
+              </td>
+              <td class="p-3 font-medium">Kopi Susu Gula Aren</td>
+              <td class="p-3 text-gray-600 dark:text-gray-400">Kopi Susu</td>
+              <td class="p-3">Rp 18.000</td>
+              <td class="p-3"><! -- badge status, Bagian 5 -- ></td>
+              <td class="p-3"><! -- tombol aksi, Bagian 6 -- ></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </body>
+  </html>
